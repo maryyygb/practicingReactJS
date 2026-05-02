@@ -1,0 +1,171 @@
+.btn {
+    background: red;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    color: white;
+    font-size: 1rem;
+}
+
+button {
+    margin: .5rem;
+}
+
+p.p-tag {
+    font-size: 1.2rem;
+}
+
+/* Form-Box */
+div.form-box {
+    background: black;
+    color: white;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    text-align: right;
+}
+
+ul.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+ul.form li {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+p.label {
+    font-size: 1rem;
+}
+
+input.c-name {
+    outline: none;
+    border: none;
+    border-radius: 3px;
+    font-size: 1rem;
+    padding: 5px 10px;
+    height: 35px;
+    width: 250px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input.c {
+    outline: none;
+    border: none;
+    border-radius: 3px;
+    font-size: 1rem;
+    padding: 5px 10px;
+    height: 35px;
+    width: 250px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+textarea.adr {
+    outline: none;
+    border: none;
+    border-radius: 3px;
+    width: 250px;
+    font-size: 1rem;
+    padding: 5px 10px;
+    height: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+select.p-method {
+    width: 270px;
+    font-size: 1rem;
+    padding: 5px 10px;
+    height: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 3px;
+}
+
+textarea.cus-cmmnt {
+    outline: none;
+    border: none;
+    border-radius: 3px;
+    width: 250px;
+    font-size: 1rem;
+    padding: 5px 10px;
+    height: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+p.note {
+    font-style: italic;
+    text-align: center;
+}
+
+button.proceed {
+    padding: 1rem 2.5rem;
+    width: 260px;
+    border: none;
+    outline: none;
+    border-radius: 3px;
+    font-size: .9rem;
+    font-weight: 800;
+}
+
+/* Receipt-Box */
+div.receipt-box {
+    background: rgb(240, 236, 236);
+    color: #f5f5f5;
+    padding: 1rem 2rem;
+    color: black;
+    min-width: 350px;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+p.rcpt-design {
+    font-size: 1rem;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+p.rcpt-name {
+    width: 400px;
+    font-weight: 800;
+}
+
+p.cus {
+    text-align: justify;
+}
+
+li.total-pur {
+    background: black;
+    color: white;
+    padding: 0 1rem;
+}
+
+h4.header {
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+div.receipt-box > ul {
+    display: flex;
+    flex-direction: column;
+    padding-inline-start: 0;
+    width: 500px;
+}
+
+div.receipt-box ul li {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: space-between;
+    text-align: left;
+}
+

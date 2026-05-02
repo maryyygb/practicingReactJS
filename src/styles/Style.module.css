@@ -1,0 +1,227 @@
+div.container {
+    background: pink;
+    padding: 2rem;
+    margin: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* START OF DIGITAL CLOCK STYLES */
+
+div.dc_body {
+    background-image: url('../styles/bg.jpg');
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.dc_con {
+    backdrop-filter: blur(7px);
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    width: 80vw;
+    text-align: center;
+}
+
+div.dc_clock > span {
+    color: #f5f5f5;
+    font-size: 6rem;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.514);
+}
+
+div.dc_clock > p {
+    color: #f5f5f5;
+    font-style: italic;
+    font-size: 1.2em;
+}
+
+/* END OF DIGITAL CLOCK STYLES */
+
+/* UseEffect.jsx CardE */
+
+ul.cardEUl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+li.cardE {
+    display: flex;
+    flex-direction: column;
+    background: black;
+    color: #f5f5f5;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+}
+
+h3.cardName {
+    margin-bottom: -.5rem;
+    font-size: 1.7rem;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 1px;
+}
+
+p.cardBio {
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(50, 184, 50);
+    color: black;
+    padding: 2px 5px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+}
+
+button.cardEBtn {
+    border: none;
+    outline: none;
+    width: 200px;
+    padding: 3px 8px;
+    background: red;
+    color: white;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 3px;
+    font-weight: 800;
+    border-radius: 5px;
+}
+
+p.cardEStat {
+    background: black;
+    font-size: 1rem;
+    font-style: italic;
+    color: red;
+    font-weight: 500;
+    padding: 3px 6px;
+    border-radius: 5px;
+}
+
+/* End of UseEffect.jsx */
+
+h2.tdlHeader {
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    margin-bottom: 0;
+}
+
+div.tdlBox {
+    background: black;
+    color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-width: 400px;
+    text-align: center;
+    padding: 1rem 2rem;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+}
+
+ul.tdlUl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #f5f5f5;
+    list-style-type: decimal;
+}
+
+li.tdlList {
+    gap: 3px;
+    color: #f5f5f5;
+}
+
+input.tdlInput {
+    width: 15rem;
+    outline: none;
+    padding: 5px 1rem;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+
+button.tdlBtnSub {
+    font-size: 1rem;
+    background: white;
+    color: black;
+    border: none;
+    outline: none;
+    padding: 5px 1rem;
+    border-radius: 5px;
+}
+
+.list {
+    border: 1px solid black;
+    border-radius: 5px;
+    max-width: 22rem;
+    margin: 1rem;
+}
+
+.name {
+    font-weight: 800;
+}
+
+.name, .age, .status {
+    font-family: 'Franklin Gothic', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.5rem;
+    margin: 5px 1rem;
+}
+
+.welcomeMessage {
+    font-weight: 800;
+    font-size: 1.5rem;
+    background: green;
+    color: white;
+    box-shadow: 1px 3px 1rem black;
+    max-width: 350px;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 5rem;
+}
+
+.loginPrompt {
+    font-weight: 800;
+    font-size: 1.5rem;
+    background: red;
+    color: white;
+    box-shadow: 1px 3px 1rem black;
+    max-width: 350px;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 5rem;
+}
+
+button.reveal {
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    padding: 1rem 2rem;
+    background: black;
+    color: #f5f5f5;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+button.reveal:hover {
+    background: red;
+}
