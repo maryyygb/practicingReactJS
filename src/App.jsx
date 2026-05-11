@@ -14,6 +14,7 @@ import DigitalClock from './SmallProjects/DigitalClock.jsx';
 import CompA from './InnerComponents/CompA.jsx';
 import UseRef from './UseRef.jsx';
 import StopWatch from './SmallProjects/StopWatch.jsx';
+import ToDoListVer1 from './SmallProjects/ToDoListVer1.jsx';
 
 function App() {
 
@@ -26,6 +27,8 @@ function App() {
 
   return (
     <>
+    {/* This is a practice code for reviewing react */}
+    <ToDoListVer1/>
 
         <DigitalClock />
 
